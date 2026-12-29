@@ -1,0 +1,20 @@
+name = "heather-personal-web"
+main = "server/worker.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# 静态页面：dist/（由 [build] 里的 npm run build 生成）
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = true
+
+# D1 数据库（名字 heather-knowaboutme；页面里的绑定变量名必须是 DB）
+[[d1_databases]]
+binding = "DB"
+database_name = "heather-knowaboutme"
+database_id = "a7e21fbc-529f-445b-8ac7-cc4696135e80"
+
+[build]
+command = "npm run build"
