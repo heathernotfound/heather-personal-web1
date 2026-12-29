@@ -1,0 +1,128 @@
+{
+  "sections": [
+    {
+      "id": "video",
+      "label": "视频",
+      "en": "VIDEO",
+      "accent": "#C8102E",
+      "desc": "剪过的一些片子",
+      "works": [
+        {
+          "id": "v1",
+          "title": "示例视频 · 一分钟短片",
+          "date": "2026.11",
+          "summary": "用手机剪的一分钟小片，记录一次日落。",
+          "tags": [
+            "剪辑",
+            "短片"
+          ],
+          "cover": "works/cover-video-1.svg",
+          "body": "这里写这件作品的来龙去脉：为什么拍、怎么剪、用了什么工具。\n\n示例里放的是一个公开的测试视频，把「视频」一栏换成你的 B 站 / YouTube 链接，或放进 public/works/ 的本地 mp4，就能在详情里直接播放。",
+          "link": "",
+          "images": [],
+          "video": "https://mdn.github.io/shared-assets/videos/flower.mp4"
+        },
+        {
+          "id": "v2",
+          "title": "示例视频 · 还没上传",
+          "date": "2026.09",
+          "summary": "视频一栏留空时会显示封面和说明，填上地址就能播放。",
+          "tags": [
+            "占位"
+          ],
+          "cover": "works/cover-video-2.svg",
+          "body": "把视频地址填到编辑表单的「视频」一栏：可以贴 B 站或 YouTube 的视频页链接，也可以填 works/xxx.mp4 这样的本地文件。",
+          "link": "",
+          "images": [],
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "label": "图文",
+      "en": "STORY",
+      "accent": "#B9852B",
+      "desc": "写过、拍过的一些图文",
+      "works": [
+        {
+          "id": "s1",
+          "title": "示例图文 · 一次散步的记录",
+          "date": "2026.10",
+          "summary": "三张图加一段文字，点开可以左右翻看。",
+          "tags": [
+            "随手拍",
+            "散步"
+          ],
+          "cover": "works/cover-story-1.svg",
+          "body": "傍晚出门走了一圈，路边的光特别好。\n\n「图片」一栏可以填多行地址，详情纸卡里会变成可以翻看的图集。",
+          "link": "",
+          "images": [
+            "works/story-1-a.svg",
+            "works/story-1-b.svg",
+            "works/story-1-c.svg"
+          ],
+          "video": ""
+        },
+        {
+          "id": "s2",
+          "title": "示例图文 · 读书笔记",
+          "date": "2026.08",
+          "summary": "读到一半记下来的几句话。",
+          "tags": [
+            "阅读"
+          ],
+          "cover": "works/cover-story-2.svg",
+          "body": "把「图文」版块当成你的长文和图集目录：一件作品可以是几张图、一段文字，也可以带一个原文链接。",
+          "link": "",
+          "images": [
+            "works/story-2-a.svg",
+            "works/story-2-b.svg"
+          ],
+          "video": ""
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "工具",
+      "en": "TOOLS",
+      "accent": "#2E6F6A",
+      "desc": "做过的一些小工具",
+      "works": [
+        {
+          "id": "t1",
+          "title": "示例工具 · 小计算器",
+          "date": "2026.07",
+          "summary": "一个放在浏览器里的轻量工具。",
+          "tags": [
+            "工具",
+            "Web"
+          ],
+          "cover": "works/cover-tool-1.svg",
+          "body": "工具类作品通常有一个可以打开的网址：填在「外部链接」里，详情纸卡底部就会出现「打开链接」按钮。",
+          "link": "https://example.com",
+          "images": [
+            "works/tool-1-a.svg"
+          ],
+          "video": ""
+        },
+        {
+          "id": "t2",
+          "title": "示例工具 · 配色小抄",
+          "date": "2026.05",
+          "summary": "把常用配色整理成一页纸，点开链接就能用。",
+          "tags": [
+            "设计",
+            "配色"
+          ],
+          "cover": "works/cover-tool-2.svg",
+          "body": "不要封面图也可以：卡片会自动用版块颜色画一块占位封面。",
+          "link": "https://example.com",
+          "images": [],
+          "video": ""
+        }
+      ]
+    }
+  ]
+}

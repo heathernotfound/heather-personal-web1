@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='450' viewBox='0 0 800 450'>
+<rect width='800' height='450' fill='#F6F1E7'/>
+<rect x='0' y='0' width='800' height='16' fill='#B9852B'/>
+<rect x='0' y='434' width='800' height='16' fill='#B9852B'/>
+<circle cx='640' cy='112' r='46' fill='#B9852B' opacity='0.22'/>
+<path d='M0 360 Q160 270 320 340 T640 320 T800 350 L800 434 L0 434 Z' fill='#B9852B' opacity='0.14'/>
+<path d='M0 392 Q200 330 400 386 T800 380 L800 434 L0 434 Z' fill='#B9852B' opacity='0.20'/>
+<text x='400' y='150' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-weight='700' font-size='26' letter-spacing='10' fill='#B9852B'>STORY · 图文</text>
+<text x='400' y='318' text-anchor='middle' font-family='Georgia, "Times New Roman", serif' font-weight='700' font-size='190' fill='#B9852B' opacity='0.92'>01</text>
+<text x='400' y='392' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-weight='700' font-size='20' letter-spacing='7' fill='#7b6f62'>HEATHER · WORKS</text>
+</svg>

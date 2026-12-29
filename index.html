@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#ece3d4" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%23C8102E'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-weight='700' font-size='42' text-anchor='middle' fill='%23F7F4EE'%3EH%3C/text%3E%3C/svg%3E"
+    />
+    <title>Heather · Personal Pack</title>
+    <meta name="description" content="Heather 的 3D 交互式个人主页 —— 一只可以打开的红烟盒，里面卷着几支会展开的纸筒。" />
+  </head>
+  <body>
+    <canvas id="stage" tabindex="-1" role="img" aria-label="Heather 3D 烟盒：点击打开或合上，打开后点击纸筒展开内容，拖拽旋转"></canvas>
+
+    <header class="brand">
+      <span class="brand-mark">Heather</span>
+      <span class="brand-sub" id="brand-sub">PERSONAL PACK · VOL. 01</span>
+    </header>
+
+    <div class="hint" id="hint" aria-live="polite">
+      <span class="hint-dot" aria-hidden="true"></span>
+      <span id="hint-text">点击烟盒打开 · 拖拽旋转</span>
+    </div>
+
+    <button id="roll-btn" class="roll-btn" type="button">
+      <span class="roll-ico" aria-hidden="true">↺</span>
+      <span id="roll-label">卷起纸卷</span>
+    </button>
+
+    <!-- 留言板操作条：位置由脚本按挂轴上的输入区投影到屏幕 -->
+    <div id="gb-anchor" class="gb-anchor" aria-hidden="true">
+      <div class="gb-bar">
+        <button id="gb-write" class="gb-btn gb-btn-primary" type="button">✎ 写一张便签</button>
+        <button id="gb-mine" class="gb-btn" type="button">我的悄悄话</button>
+        <button id="gb-exit" class="gb-btn gb-btn-mode" type="button" hidden>退出</button>
+        <button id="gb-owner" class="gb-lock" type="button" title="站主入口" aria-label="站主入口">🔒</button>
+      </div>
+      <div class="gb-status" id="gb-status"></div>
+    </div>
+
+    <button id="a11y-toggle" class="sr-only" type="button">打开或合上烟盒</button>
+
+    <div class="loader" id="loader" aria-hidden="true">
+      <span class="loader-mark">Heather</span>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

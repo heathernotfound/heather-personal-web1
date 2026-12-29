@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7dcb4"/>
+      <stop offset="0.55" stop-color="#efa67c"/>
+      <stop offset="1" stop-color="#d47a63"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f7f8c"/>
+      <stop offset="1" stop-color="#2a4d5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="350" fill="url(#sky)"/>
+  <circle cx="280" cy="112" r="46" fill="#fff2d4"/>
+  <path d="M0 236 Q100 222 200 236 T400 236 V350 H0Z" fill="url(#sea)"/>
+  <path d="M0 260 Q80 250 160 260 T320 260 T480 260" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.3"/>
+  <path d="M0 300 Q70 290 140 300 T280 300 T420 300" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.2"/>
+  <path d="M62 348 L62 262 L118 214 L174 262 L174 348 Z" fill="#f6efe2"/>
+  <polygon points="50,266 118,206 186,266" fill="#b5543a"/>
+  <rect x="98" y="288" width="26" height="60" fill="#7a4a2b"/>
+  <rect x="136" y="286" width="22" height="22" fill="#3f6f7a"/>
+</svg>

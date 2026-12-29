@@ -1,0 +1,13 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='450' viewBox='0 0 800 450'>
+<rect width='800' height='450' fill='#F6F1E7'/>
+<rect x='0' y='0' width='800' height='16' fill='#B9852B'/>
+<rect x='0' y='434' width='800' height='16' fill='#B9852B'/>
+<g fill='none' stroke='#B9852B' stroke-opacity='0.26' stroke-width='8'>
+<path d='M400 118 Q300 84 170 104 L170 356 Q300 336 400 372 Z'/>
+<path d='M400 118 Q500 84 630 104 L630 356 Q500 336 400 372 Z'/>
+<line x1='400' y1='122' x2='400' y2='372'/>
+</g>
+<text x='400' y='150' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-weight='700' font-size='26' letter-spacing='10' fill='#B9852B'>STORY · 图文</text>
+<text x='400' y='318' text-anchor='middle' font-family='Georgia, "Times New Roman", serif' font-weight='700' font-size='190' fill='#B9852B' opacity='0.92'>02</text>
+<text x='400' y='392' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-weight='700' font-size='20' letter-spacing='7' fill='#7b6f62'>HEATHER · WORKS</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='450' viewBox='0 0 800 450'>
+<rect width='800' height='450' fill='#F6F1E7'/>
+<rect x='0' y='0' width='800' height='16' fill='#C8102E'/>
+<rect x='0' y='434' width='800' height='16' fill='#C8102E'/>
+<circle cx='400' cy='232' r='118' fill='#C8102E' opacity='0.10'/>
+<path d='M368 160 L470 232 L368 304 Z' fill='#C8102E' opacity='0.16'/>
+<g stroke='#C8102E' stroke-opacity='0.35' stroke-width='6'>
+<line x1='60' y1='70' x2='60' y2='96'/><line x1='92' y1='70' x2='92' y2='96'/><line x1='124' y1='70' x2='124' y2='96'/>
+<line x1='676' y1='70' x2='676' y2='96'/><line x1='708' y1='70' x2='708' y2='96'/><line x1='740' y1='70' x2='740' y2='96'/>
+</g>
+<text x='400' y='150' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-weight='700' font-size='26' letter-spacing='10' fill='#C8102E'>VIDEO · 视频</text>
+<text x='400' y='318' text-anchor='middle' font-family='Georgia, "Times New Roman", serif' font-weight='700' font-size='190' fill='#C8102E' opacity='0.92'>01</text>
+<text x='400' y='392' text-anchor='middle' font-family='Arial, Helvetica, sans-serif' font-weight='700' font-size='20' letter-spacing='7' fill='#7b6f62'>HEATHER · WORKS</text>
+</svg>

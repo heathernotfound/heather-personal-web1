@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel/
+.wrangler/
+*.log
+
+# 本地运行时数据与主人口令：不要提交到公开仓库
+server/data/
+.env
+.env.*
+!.env.example
