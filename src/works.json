@@ -61,6 +61,29 @@
       "desc": "写过、拍过的一些图文",
       "works": [
         {
+          "id": "s3",
+          "title": "让我们来谈谈博尔赫斯吧",
+          "date": "2026-03-11",
+          "summary": "全程使用PS完成，给小约的第一份纪念日礼物。",
+          "tags": [
+            "PS",
+            "纪念日"
+          ],
+          "cover": "works/cover-borges.jpg",
+          "body": "全程使用PS完成，给小约的第一份纪念日礼物。显然再看已经不忍直视...",
+          "link": "",
+          "images": [
+            "works/cover-borges.jpg",
+            "works/borges-1.jpg",
+            "works/borges-2.jpg",
+            "works/borges-3.jpg",
+            "works/borges-4.jpg",
+            "works/borges-5.jpg",
+            "works/borges-6.jpg"
+          ],
+          "video": ""
+        },
+        {
           "id": "s1",
           "title": "示例图文 · 一次散步的记录",
           "date": "2026.10",
