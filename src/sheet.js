@@ -176,6 +176,69 @@ export function createSheetShell() {
   };
 }
 
+// ── 大图查看（灯箱）：图集里点图片 / 「放大」按钮打开 ────────────
+let lightbox = null;
+function ensureLightbox() {
+  if (lightbox) return lightbox;
+  const box = el('div', 'wd-lightbox');
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  const scroll = el('div', 'wd-lightbox-scroll');
+  const stage = el('div', 'wd-lightbox-stage');
+  const img = document.createElement('img');
+  img.className = 'wd-lightbox-img';
+  img.alt = '';
+  img.decoding = 'async';
+  stage.appendChild(img);
+  scroll.appendChild(stage);
+  const x = el('button', 'wd-lightbox-x', '✕');
+  x.type = 'button';
+  x.setAttribute('aria-label', '关闭大图');
+  const hint = el('div', 'wd-lightbox-hint', '点击图片切换「适应屏幕 / 原始大小」· 点空白处或按 Esc 关闭');
+  box.append(scroll, x, hint);
+
+  const onKey = (e) => {
+    if (e.key !== 'Escape') return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    closeLightbox();
+  };
+  function onScrollClick(e) {
+    if (e.target === scroll || e.target === stage) closeLightbox();
+  }
+  scroll.addEventListener('click', onScrollClick);
+  x.addEventListener('click', closeLightbox);
+  img.addEventListener('click', () => {
+    const zoomed = box.classList.toggle('is-zoom');
+    hint.textContent = zoomed ? '原始大小 · 拖动/滚动查看细节 · 再点图片或点空白处关闭' : '点击图片切换「适应屏幕 / 原始大小」· 点空白处或按 Esc 关闭';
+    if (zoomed) {
+      scroll.scrollTop = 0;
+      scroll.scrollLeft = 0;
+    }
+  });
+
+  document.body.appendChild(box);
+  lightbox = { box, scroll, img, hint, onKey };
+  return lightbox;
+}
+export function openLightbox(src, alt = '') {
+  const lb = ensureLightbox();
+  lb.img.src = src;
+  lb.img.alt = alt;
+  lb.box.classList.remove('is-zoom');
+  lb.hint.textContent = '点击图片切换「适应屏幕 / 原始大小」· 点空白处或按 Esc 关闭';
+  lb.scroll.scrollTop = 0;
+  lb.scroll.scrollLeft = 0;
+  lb.box.classList.add('is-on');
+  window.addEventListener('keydown', lb.onKey, true);
+}
+export function closeLightbox() {
+  if (!lightbox) return;
+  lightbox.box.classList.remove('is-on');
+  lightbox.box.classList.remove('is-zoom');
+  window.removeEventListener('keydown', lightbox.onKey, true);
+}
+
 // ── 媒体区：视频优先，其次图集 ──────────────────────────────
 export function buildMedia(work) {
   const vid = resolveVideo(work.video);
@@ -210,10 +273,20 @@ export function buildMedia(work) {
   let idx = 0;
   const fig = el('div', 'wd-stage');
   const img = document.createElement('img');
-  img.className = 'wd-shot';
+  img.className = 'wd-shot is-zoomable';
   img.alt = work.title || '';
   img.decoding = 'async';
+  img.title = '点击查看大图';
+  img.addEventListener('click', () => openLightbox(img.src, img.alt));
   fig.appendChild(img);
+  const zoomBtn = el('button', 'wd-zoom', '放大 ⤢');
+  zoomBtn.type = 'button';
+  zoomBtn.setAttribute('aria-label', '查看大图');
+  zoomBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    openLightbox(img.src, img.alt);
+  });
+  fig.appendChild(zoomBtn);
   const counter = el('span', 'wd-counter');
   fig.appendChild(counter);
 
